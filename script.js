@@ -188,3 +188,34 @@ document.addEventListener('DOMContentLoaded', () => {
     const m = location.hash.match(/^#lecture-(\d+(?:-\d+)?)$/);
     if (m) setTimeout(() => goToLecture(m[1]), 300);
 });
+
+// --- ORCID: número de obras e as três mais recentes, lidos da API pública (o HTML tem um fallback estático) ---
+document.addEventListener('DOMContentLoaded', () => {
+    const card = document.getElementById('orcid-card');
+    if (!card) return;
+    const id = card.dataset.orcid;
+    fetch(`https://pub.orcid.org/v3.0/${id}/works`, { headers: { Accept: 'application/json' } })
+        .then(r => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then(data => {
+            const works = (data.group || [])
+                .map(g => g['work-summary'][0])
+                .map(w => ({
+                    year: Number(w['publication-date']?.year?.value) || 0,
+                    month: Number(w['publication-date']?.month?.value) || 0,
+                    title: w.title?.title?.value || ''
+                }))
+                .filter(w => w.title)
+                .sort((a, b) => b.year - a.year || b.month - a.month);
+            if (!works.length) return;
+            document.getElementById('orcid-count').textContent = works.length;
+            const list = document.getElementById('orcid-works');
+            list.replaceChildren(...works.slice(0, 3).map(w => {
+                const li = document.createElement('li');
+                const y = document.createElement('span');
+                y.textContent = w.year || '';
+                li.append(y, ' ', w.title);
+                return li;
+            }));
+        })
+        .catch(() => { /* mantém o conteúdo estático */ });
+});

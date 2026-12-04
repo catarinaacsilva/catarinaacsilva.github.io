@@ -8,9 +8,9 @@ This website is hosted using **GitHub Pages** and is designed to provide an eleg
 
 ### Key Features
 *   **Biography & Academic Path**: Details on my background and academic achievements.
-*   **Research Interests**: Information on my work in Cybersecurity, Privacy Engineering, and DevPrivOps.
-*   **Project Showcase**: Highlights of current and past research initiatives (e.g., RIGOUROUS, NEXUS).
-*   **Publications**: Links to my research work via ORCID, Google Scholar, and ResearchGate.
+*   **Research Lines**: Four lines (DevPrivOps, privacy quantification, threat detection, human-centred and health privacy), each with its published venues and ongoing work.
+*   **Project Showcase**: Cards with logos and project colours (`img/projects/`) for RIGOUROUS, NEXUS and ACTIVAS.
+*   **Publications**: Profile cards for ResearchGate, Google Scholar and ORCID. The ORCID card loads the work count and latest works from the public ORCID API; the Scholar numbers are a manual snapshot to update in `index.html`.
 *   **Teaching**: Interactive access to course materials, slides, and practical guides for students at ESTGA (University of Aveiro).
 
 ## Structure

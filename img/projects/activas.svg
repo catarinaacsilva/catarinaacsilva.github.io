@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" role="img" aria-label="ActiVas">
+  <g fill="none" stroke="#139a87" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 70 h18 l10 -26 l14 46 l12 -34 l8 14 h18"/>
+  </g>
+  <text x="104" y="74" font-family="'Open Sans', Arial, sans-serif" font-size="50" font-weight="700" fill="#0d5e56">Acti<tspan fill="#139a87">Vas</tspan></text>
+  <text x="106" y="98" font-family="'Open Sans', Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#4b7f79">ACTIVE · SAFE · HEALTHY</text>
+</svg>
