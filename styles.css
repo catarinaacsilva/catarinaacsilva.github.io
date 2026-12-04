@@ -214,7 +214,7 @@ h2 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 400; colo
 .sidebar-icons .is-empty { visibility: hidden; }
 .sidebar-lectures .sidebar-icons a:hover { color: var(--primary-color); background: none; border-left: 0; }
 .sidebar-lectures li > a { display: flex; gap: 0.6rem; padding: 0.4rem 0.75rem 0.4rem 0.5rem; color: var(--text-main); border-left: 2px solid transparent; line-height: 1.35; }
-.sidebar-lectures a span { color: var(--accent-color); font-weight: 600; min-width: 1.4rem; }
+.sidebar-lectures a span { color: var(--accent-color); font-weight: 600; min-width: 1.4rem; white-space: nowrap; }
 .sidebar-lectures a:hover { background: var(--bg-muted); border-left-color: var(--accent-color); }
 @media (max-width: 900px) {
     .course-layout { grid-template-columns: 1fr; gap: 1.5rem; }

@@ -115,16 +115,14 @@ const COURSES = [
         'Tecnologias de Comunicação Sem Fios para IoT', 'Redes de Longo Alcance e Baixo Consumo (LPWAN)',
         'Bluetooth e Bluetooth Low Energy', 'Bluetooth Low Energy: Programação',
         'Gateways BLE e Notificações Assíncronas', 'Zigbee',
-        'Redes IP para IoT: IPv4, NAT, IPv6 e Neighbor Discovery', '6LoWPAN',
-        '6TiSCH e Encaminhamento em Redes de Baixo Consumo',
-        'Protocolos da Camada de Sessão: HTTP, CoAP e XMPP', 'Middleware Orientado a Mensagens: MQTT e AMQP',
-        'Integração Prática: Zigbee2MQTT', 'Revisão e Entrega do Mini-Projeto'],
-      slides: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], lab: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+        'Redes IP para IoT: IPv4, NAT, IPv6 e Neighbor Discovery',
+        'IPv6 em Redes Restritas: 6LoWPAN, 6TiSCH e RPL',
+        'Dos Dados à Aplicação: CoAP, MQTT, AMQP e Zigbee2MQTT', 'Revisão e Entrega do Mini-Projeto'],
+      // Aulas 9 a 13 dadas em duas sessões (5 e 11 Dez 2026): identificadores não sequenciais
+      ids: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13', 14],
+      slides: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13', 14], lab: [2, 3, 4, 5, 6, 7, 8, 14],
       code: { 2: '../materiais/UC-TCIOT/Aula02/PT/codigo.zip', 4: '../materiais/UC-TCIOT/Aula04/PT/codigo.zip',
-              5: '../materiais/UC-TCIOT/Aula05/PT/codigo.zip', 6: '../materiais/UC-TCIOT/Aula06/PT/codigo.zip',
-              9: '../materiais/UC-TCIOT/Aula09/PT/codigo.zip', 10: '../materiais/UC-TCIOT/Aula10/PT/codigo.zip',
-              11: '../materiais/UC-TCIOT/Aula11/PT/codigo.zip', 12: '../materiais/UC-TCIOT/Aula12/PT/codigo.zip',
-              13: '../materiais/UC-TCIOT/Aula13/PT/firmware.zip' } },
+              5: '../materiais/UC-TCIOT/Aula05/PT/codigo.zip', 6: '../materiais/UC-TCIOT/Aula06/PT/codigo.zip' } },
     { file: 'uc-icn.html', name: 'Infraestruturas de Computação na Nuvem', lectures: [
         'Introdução e Contexto de Datacenters', 'Arquitetura de Datacenters e Modelos de Operação',
         'Virtualização de Sistemas', 'Contentores e Isolamento de Processos',
@@ -147,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
     nav.innerHTML = '<p class="sidebar-title">Unidades curriculares</p>' + COURSES.map(c => {
         const open = c.file === current;
         const items = c.lectures.map((t, i) => {
-            const n = i + 1;
+            const n = c.ids ? c.ids[i] : i + 1;
             const code = c.code && c.code[n];
             // Três posições fixas antes do título: slides, laboratório, código-fonte
             const icons = `<span class="sidebar-icons">
@@ -155,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <i class="fas fa-laptop-code${c.lab.includes(n) ? '' : ' is-empty'}" title="Laboratório / guião"></i>
                 ${code ? `<a class="sidebar-code" href="${code}" title="Código-fonte" aria-label="Código-fonte da aula ${n}"><i class="fab fa-github"></i></a>` : '<i class="fab fa-github is-empty"></i>'}
             </span>`;
-            return `<li>${icons}<a href="${c.file}#lecture-${n}" data-lecture="${n}"><span>${n}</span>${t}</a></li>`;
+            return `<li>${icons}<a href="${c.file}#lecture-${n}" data-lecture="${n}"><span>${String(n).replace('-', '–')}</span>${t}</a></li>`;
         }).join('');
         return `<div class="sidebar-course${open ? ' is-open' : ''}">
             <button type="button" class="sidebar-course-btn" aria-expanded="${open}">
@@ -187,6 +185,6 @@ document.addEventListener('DOMContentLoaded', () => {
         goToLecture(a.dataset.lecture);
     }));
 
-    const m = location.hash.match(/^#lecture-(\d+)$/);
+    const m = location.hash.match(/^#lecture-(\d+(?:-\d+)?)$/);
     if (m) setTimeout(() => goToLecture(m[1]), 300);
 });
