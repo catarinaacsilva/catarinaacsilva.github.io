@@ -41,7 +41,6 @@ a:hover { color: var(--accent-color); }
 
 /* --- Layout Geral das Secções --- */
 .section { padding: 6rem 2rem; }
-.bg-muted { background-color: var(--bg-muted); }
 .container { max-width: var(--page-max); margin: 0 auto; }
 
 h2 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 400; color: var(--primary-color); }

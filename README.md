@@ -18,7 +18,7 @@ This website is hosted using **GitHub Pages** and is designed to provide an eleg
 *   `/ucs/`: Contains the specific pages for each course taught.
 *   `/materiais/`: Repository for all downloadable and viewable academic documents (slides, guides, and supporting materials).
 *   `/img/`: Image assets used across the website (`img/orgs/` institution logos for the journey timeline, `img/projects/` project logos, `img/profiles/` research profile previews).
-*   `index.html`: Main landing page of the portfolio.
+*   `index.html`: Main landing page of the portfolio (meta description, Open Graph image `img/og-image.jpg`, favicon `img/favicon.svg`).
 *   `styles.css`: CSS stylesheet ensuring a clean, professional aesthetic.
 *   `script.js`: Logic for managing interactive content and document viewing.
 
