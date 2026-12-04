@@ -10,7 +10,7 @@ This website is hosted using **GitHub Pages** and is designed to provide an eleg
 *   **Biography & Academic Path**: Details on my background and academic achievements.
 *   **Research Lines**: Four lines (DevPrivOps, privacy quantification, threat detection, human-centred and health privacy), each with its published venues and ongoing work.
 *   **Project Showcase**: Cards with logos and project colours (`img/projects/`) for RIGOUROUS, NEXUS and ACTIVAS.
-*   **Publications**: ResearchGate, Google Scholar and ORCID cards, each with a browser-style preview of the profile page (`img/profiles/*.webp`, scrolls on hover). Scholar and ORCID previews are real screenshots; ResearchGate blocks automated access, so its preview is a reconstruction with real data. Refresh the images when the profiles change.
+*   **Publications**: ResearchGate, Google Scholar and ORCID cards, each with a browser-style preview of the profile page (`img/profiles/*.webp`, scrolls on hover). Scholar and ORCID previews are real screenshots; The ResearchGate preview combines a screenshot of the profile header (sent by the author, ResearchGate blocks automated access) with a reconstructed research list (`.agents/previews/rg-body.html`). Refresh the images when the profiles change.
 *   **Teaching**: Interactive access to course materials, slides, and practical guides for students at ESTGA (University of Aveiro).
 
 ## Structure
