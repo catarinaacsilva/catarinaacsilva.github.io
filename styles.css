@@ -215,11 +215,9 @@ h2 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 400; colo
 .rl-icon { width: 3rem; height: 3rem; border-radius: 50%; display: grid; place-items: center; font-size: 1.25rem; color: var(--rl); background: color-mix(in srgb, var(--rl) 12%, white); }
 .rl-card h3 { font-family: var(--font-heading); font-size: 1.3rem; color: var(--primary-color); margin-bottom: 0.75rem; line-height: 1.35; }
 .rl-card > p { font-size: 0.95rem; color: var(--text-light); line-height: 1.65; }
-.rl-pubs { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0; }
+.rl-pubs { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: auto 0 0; padding-top: 1.25rem; }
 .rl-pubs li { font-size: 0.78rem; font-weight: 600; color: var(--rl); border: 1px solid color-mix(in srgb, var(--rl) 40%, white); background: color-mix(in srgb, var(--rl) 6%, white); padding: 3px 10px; border-radius: 999px; }
 .rl-pubs li span { color: var(--primary-color); margin-right: 0.25rem; }
-.rl-card > p.rl-next { margin-top: auto; padding-top: 1rem; border-top: 1px dashed var(--border-color); font-size: 0.85rem; color: var(--text-main); font-style: italic; }
-.rl-next i { color: var(--rl); margin-right: 0.4rem; font-style: normal; }
 @media (max-width: 900px) { .rl-grid { grid-template-columns: 1fr; } }
 
 /* --- Projetos em cartões com a cor de cada projeto --- */
@@ -234,7 +232,6 @@ h2 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 400; colo
 .project-card h3 { font-family: var(--font-heading); font-size: 1.3rem; color: var(--pc); margin-bottom: 0.5rem; }
 .project-card p { font-size: 0.93rem; color: var(--text-light); line-height: 1.65; }
 .project-link { margin-top: auto; padding-top: 1.25rem; font-size: 0.85rem; font-weight: 600; color: var(--pc); }
-.project-earlier { margin-top: 2rem; font-size: 0.92rem; color: var(--text-light); }
 @media (max-width: 1000px) { .project-cards { grid-template-columns: 1fr; } }
 
 /* --- Perfis de publicações: preview da página de cada perfil --- */
@@ -324,3 +321,6 @@ h2 { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 400; colo
     .jc-icon { width: 2.1rem; height: 2.1rem; font-size: 0.85rem; border-radius: 8px; }
     .jc h4 { font-size: 1rem; }
 }
+
+/* --- Secções sem frase introdutória: espaço entre o divisor e o conteúdo --- */
+.divider + .rl-grid, .divider + .project-cards, .divider + .profile-cards, .divider + .courses-grid { margin-top: 2.5rem; }
