@@ -117,10 +117,10 @@ const COURSES = [
         'Gateways BLE e Notificações Assíncronas', 'Zigbee',
         'Redes IP para IoT: IPv4, NAT, IPv6 e Neighbor Discovery',
         'IPv6 em Redes Restritas: 6LoWPAN, 6TiSCH e RPL',
-        'Dos Dados à Aplicação: CoAP, MQTT, AMQP e Zigbee2MQTT', 'Revisão e Entrega do Mini-Projeto'],
+        'Dos Dados à Aplicação: CoAP, MQTT, AMQP e Zigbee2MQTT'],
       // Aulas 9 a 13 dadas em duas sessões (5 e 11 Dez 2026): identificadores não sequenciais
-      ids: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13', 14],
-      slides: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13', 14], lab: [2, 3, 4, 5, 6, 7, 8, 14],
+      ids: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13'],
+      slides: [1, 2, 3, 4, 5, 6, 7, 8, '9-10', '11-13'], lab: [2, 3, 4, 5, 6, 7, 8],
       code: { 2: '../materiais/UC-TCIOT/Aula02/PT/codigo.zip', 4: '../materiais/UC-TCIOT/Aula04/PT/codigo.zip',
               5: '../materiais/UC-TCIOT/Aula05/PT/codigo.zip', 6: '../materiais/UC-TCIOT/Aula06/PT/codigo.zip' } },
     { file: 'uc-icn.html', name: 'Infraestruturas de Computação na Nuvem', lectures: [
